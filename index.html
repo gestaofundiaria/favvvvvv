@@ -3233,7 +3233,7 @@ async function login() {
         return copia;
     }
 
-    carregarGeojson('/api/teste.geojson', 'imoveis')
+    carregarGeojson('/api/arquivos/teste.geojson', 'imoveis')
       .then(function(data) {
           data = normalizarGeoJsonParaLeaflet(data);
           if (data && data.type === 'FeatureCollection' && Array.isArray(data.features)) {
